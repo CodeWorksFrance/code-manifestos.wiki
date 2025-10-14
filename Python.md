@@ -1,4 +1,6 @@
-# Prefer using keyword-only arguments
+# Python Code Manifesto
+
+## Prefer using keyword-only arguments
 
 Counter-example
 
