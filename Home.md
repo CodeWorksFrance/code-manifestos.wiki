@@ -1,3 +1,3 @@
-Welcome to the CodeWorks Code Manifesto
+Welcome to the CodeWorks Code Manifestos Wiki !
 
-Feel free to edit this wiki
+Feel free to edit these pages :)
