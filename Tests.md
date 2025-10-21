@@ -4,7 +4,7 @@
 
 Recommendations:
 
-## Use Playwright or something similar, NOT Selenium
+### Use Playwright or something similar, NOT Selenium
 
 Why?
 
@@ -12,13 +12,13 @@ Playwright's API guides you to write non-flaky tests, by only exposing methods s
 
 Also, Playwright uses implicit timeouts by default, which means writing tests for "modern" Web Apps (using Angular, Vue or React) is much easier.
 
-## Use data-testId as soon as using locators gets awkward
+### Use data-testId as soon as using locators gets awkward
 
 Why ?
 
 It's much simpler to patch the front-end to add the `data-testId` in the correct location than wasting time coming up withe the correct chain of loctors. Plus, it helps breaking silos.
 
-## Don't use codegen
+### Don't use codegen
 
 It's much easier to have maintainable and readable automated tests if you *do not* use code generation to produce them.
 
