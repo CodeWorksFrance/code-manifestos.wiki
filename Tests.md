@@ -4,13 +4,13 @@
 
 Recommendations:
 
-* Use Playwright or something similar, NOT Selenium
+## Use Playwright or something similar, NOT Selenium
 
 Why?
 
 Playwright's API guides you to write non-flaky tests, by only exposing methods such as `getByRole` or `getByLabel` - Selenium's API is too broad and easier to misuse.
 
-* Use data-testId as soon as using locators gets awkward
+## Use data-testId as soon as using locators gets awkward
 
 Why ?
 
