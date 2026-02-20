@@ -20,12 +20,14 @@ to the `update_object` function.
 
 **Suggested alternative**
 
+Use a bare `*` to signify "keyword-only" arguments:
+
 ```
 # Definition
-def update_object(*, name, attribute, in_batch): ...
+def update_object(instance, *, name, attribute, in_batch): ...
 
 
 # Calls:
-update_object(instance=pipe, attribute="diameter")
-update_object(instance=pipe, attribute="diameter", in_batch=False)
+update_object(pipe, attribute="diameter")
+update_object(pipe, attribute="diameter", in_batch=False)
 ```
