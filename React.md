@@ -53,7 +53,7 @@ for the buttons at the bottom.
 
 In the from footer, you have 3 buttons: 'previous', 'next', 'submit'
 
-Counter example:
+**Counter example**:
 
 ```tsx
 function Form() {
@@ -99,7 +99,7 @@ function FormFooter(props: FormFooterProps ) {
 }
 ```
 
-Suggested alternative: group props using meaningful names,
+**Suggested alternative**: group props using meaningful names,
 by separating props relative to from handling from the ones
 related to tab navigation:
 
