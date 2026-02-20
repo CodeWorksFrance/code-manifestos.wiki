@@ -2,7 +2,7 @@
 
 ## Prefer using keyword-only arguments
 
-Counter-example
+**Counter example**:
 
 ```python
 # Definition:
@@ -18,7 +18,7 @@ In addition to be hard to read, breakage can happen if a new positional argument
 to the `update_object` function.
 
 
-We suggest doing this instead:
+**Suggested alternative**
 
 ```
 # Definition
