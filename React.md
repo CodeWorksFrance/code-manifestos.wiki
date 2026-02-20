@@ -2,7 +2,7 @@
 
 ## Avoid using ternaries in JSX
 
-Counter example:
+**Counter example**:
 
 ```jsx
 function ProgressBar() {
@@ -16,7 +16,7 @@ function Toolbar() {
 }
 ```
 
-Suggested alternative:
+**Suggested alternative**:
 
 ```tsx
 function ProgressBar(props) {
