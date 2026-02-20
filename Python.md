@@ -22,7 +22,7 @@ to the `update_object` function.
 
 Use a bare `*` to signify "keyword-only" arguments:
 
-```
+```python
 # Definition
 def update_object(instance, *, name, attribute, in_batch): ...
 
