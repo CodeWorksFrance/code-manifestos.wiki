@@ -1,0 +1,19 @@
+patterns = []
+project = [
+    "Vue",
+    "codegen",
+]
+
+[paths]
+"Python.md" = [
+    "dataclass",
+    "pydantic",
+    "str",
+]
+"React.md" = [
+    "JSX",
+    "const",
+    "tsx",
+]
+
+[skipped]
