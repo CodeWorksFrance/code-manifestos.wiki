@@ -1,5 +1,31 @@
 # Python Code Manifesto
 
+## Use a lock file
+
+**Counter examples**
+
+```python
+# In setup.py
+setup(
+
+    intall_requires=["django >= 5.0"]
+)
+```
+
+```
+# In dev-requirements.txt
+black
+```
+
+Instead, use a tool that can generate a _lock file_, like poetry
+
+That way:
+
+When Django issues a new release that fixes a security issue, you can generate the lock and make sure your application is no longer vulnerable
+
+Or, in 2027 when a new, incompatible version of black is released, you won't have
+to deal with people using different versions of black.
+
 ## Use pyproject.toml for everything
 
 It used to be you had to configure your Python project metadata in
