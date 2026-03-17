@@ -44,7 +44,7 @@ function Toolbar() {
 Rationale : ternaries are hard to read.
 
 Also, the principle here is 'the components knows if it should display itself',
-which is not far from SRP :)
+which is not far from the Single Responsibility Principle :)
 
 ## Group related props together
 
