@@ -1,5 +1,28 @@
 # Python Code Manifesto
 
+## Use pyproject.toml for everything
+
+It used to be you had to configure your Python project metadata in
+`setup.py`, `setup.cfg` or some dedicated configuration file
+(like `mypy.ini`)
+
+Nowadays, it's recommended to store everything int he `pyproject.toml` instead.
+
+Rationale:
+
+- Having only one configuration file is easier
+
+- Instead of having an ad-hoc configuration file loosly based on the INI syntax, you use a well documented format : [TOML](https://toml.io/en/)
+
+For instance, you can put the `isort` configuration in `pyproject.toml`:
+
+```toml
+[tool.isort]
+profile = "black"
+```
+
+Note: this works for almost all Python tools, flake8 being one of the few exceptions ...
+
 ## Prefer using keyword-only arguments
 
 **Counter example**:
@@ -95,7 +118,7 @@ First, [Read the fine documentation](https://mypy.readthedocs.io/en/stable/index
 If you are in a hurry, here's a simple configuration, assuming you have
 a project named "book_store" and the tests in a separate folder;
 
-```ini
+```toml
 [tool.mypy]
 packages = [
     "book_store",
@@ -109,7 +132,7 @@ If you get errors about third party libraries, read the
 
 We recommend using
 
-```ini
+```toml
 [[tool.mypy.overrides]]
 module = [
     "some_library"
